@@ -37,7 +37,7 @@ jobs:
         ruby-version: ['3.3', '3.4']
 
     steps:
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
@@ -70,7 +70,7 @@ jobs:
       id-token: write # proves to RubyGems that this is the release workflow
 
     steps:
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
